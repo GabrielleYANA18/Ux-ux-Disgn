@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- =============================================
+     HEAD — Métadonnées & Ressources externes
+============================================= -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BlenderStart — Apprends Blender étape par étape, du niveau zéro à ton premier portfolio 3D.">
+  <title>BlenderStart — Apprends Blender, étape par étape</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Feuille de styles -->
+  <link rel="stylesheet" href="blender.css">
+</head>
+
+<body>
+
+  <!-- =============================================
+       FOND DÉCORATIF — Grille & Orbes animées
+  ============================================= -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb1" aria-hidden="true"></div>
+  <div class="orb orb2" aria-hidden="true"></div>
+
+
+  <!-- =============================================
+       NAVIGATION — Fixée en haut de page
+  ============================================= -->
+  <nav role="navigation" aria-label="Menu principal">
+
+    <!-- Logo -->
+    <div class="logo">
+      <div class="logo-ic" aria-hidden="true">🔶</div>
+      BlenderStart
+    </div>
+
+    <!-- Liens de navigation -->
+    <div class="nav-links">
+      <button class="nl" id="nav-parc">Parcours</button>
+      <button class="nl" id="nav-racc">Raccourcis</button>
+      <button class="nl" id="nav-ress">Ressources</button>
+      <button class="nl" id="nav-comm">Communauté</button>
+    </div>
+
+    <!-- Call to Action -->
+    <button class="ncta" id="nav-cta">Commencer gratuitement →</button>
+
+  </nav>
+
+
+  <!-- =============================================
+       SECTION HERO — Accroche principale
+  ============================================= -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-content">
+
+      <!-- Badge accroche -->
+      <div class="badge" role="note">✦ Conçu pour les débutants comme toi</div>
+
+      <!-- Titre principal -->
+      <h1>
+        Maîtrise Blender<br>
+        <span>sans te perdre</span>
+      </h1>
+
+      <!-- Sous-titre -->
+      <p class="hero-sub">
+        Un parcours structuré, des raccourcis expliqués, une communauté bienveillante.
+        Du niveau zéro à ton premier portfolio 3D.
+      </p>
+
+      <!-- Boutons d'action -->
+      <div class="hero-act">
+        <button class="bth" id="hero-btn1">Démarrer mon parcours →</button>
+        <button class="btg" id="hero-btn2">Voir les raccourcis</button>
+      </div>
+
+      <!-- Statistiques clés -->
+      <div class="stats" role="list">
+        <div role="listitem">
+          <span class="sn">28</span>
+          <div class="sl">Modules de cours</div>
+        </div>
+        <div role="listitem">
+          <span class="sn">35+</span>
+          <div class="sl">Raccourcis expliqués</div>
+        </div>
+        <div role="listitem">
+          <span class="sn">3</span>
+          <div class="sl">Niveaux progressifs</div>
+        </div>
+        <div role="listitem">
+          <span class="sn">100%</span>
+          <div class="sl">Gratuit</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION PROBLÈMES / SOLUTIONS
+       Présentation des frustrations courantes
+       et des réponses apportées par BlenderStart
+  ============================================= -->
+  <section class="sec" id="solutions" aria-label="Problèmes résolus">
+
+    <div class="sec-lbl">Pourquoi BlenderStart ?</div>
+    <h2 class="sec-h">On a résolu tes vrais problèmes</h2>
+    <p class="sec-p">Chaque fonctionnalité répond à une frustration réelle des débutants.</p>
+
+    <div class="pb-grid">
+
+      <article class="pbc">
+        <div class="pb-prob">😤 "Je ne sais pas par où commencer"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Parcours guidé étape par étape</h3>
+        <p>Un chemin clair du niveau 0 à ton premier rendu. Pas de choix à faire, on te guide.</p>
+      </article>
+
+      <article class="pbc">
+        <div class="pb-prob">😵 "L'interface est intimidante"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Explication visuelle de chaque outil</h3>
+        <p>Chaque module te montre uniquement les outils dont tu as besoin. Rien de superflu.</p>
+      </article>
+
+      <article class="pbc">
+        <div class="pb-prob">🤯 "Je dois mémoriser tous ces raccourcis ?"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Référence interactive des raccourcis</h3>
+        <p>Cherche par action, filtre par catégorie. Les raccourcis essentiels mis en avant.</p>
+      </article>
+
+      <article class="pbc">
+        <div class="pb-prob">😟 "Mon rendu ne ressemble pas au tuto"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Checklist de progression par module</h3>
+        <p>Valide chaque étape. On t'explique exactement pourquoi ça rate et comment corriger.</p>
+      </article>
+
+      <article class="pbc">
+        <div class="pb-prob">😔 "Je me sens seul face aux problèmes"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Communauté bienveillante intégrée</h3>
+        <p>Pose tes questions, montre tes rendus. Des membres expérimentés répondent vite.</p>
+      </article>
+
+      <article class="pbc">
+        <div class="pb-prob">😰 "J'ai peur d'abandonner"</div>
+        <div class="pb-sol-lbl">✦ Notre solution</div>
+        <h3>Progression visible et motivante</h3>
+        <p>Barre de progression, badges de réussite. Tu vois où tu en es à tout moment.</p>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION PARCOURS — Modules d'apprentissage
+       Les modules sont générés dynamiquement par app.js
+  ============================================= -->
+  <section class="parc-sec" id="parcours" aria-label="Parcours d'apprentissage">
+    <div class="parc-in">
+
+      <div class="sec-lbl">Parcours d'apprentissage</div>
+      <h2 class="sec-h">Du zéro au portfolio</h2>
+      <p class="sec-p">3 niveaux progressifs. Chaque module se débloque après validation du précédent.</p>
+
+      <!-- Onglets de niveau -->
+      <div class="tabs" role="tablist" aria-label="Niveaux de difficulté">
+        <button class="tab on" role="tab" aria-selected="true"  data-niv="debutant">🟢 Débutant</button>
+        <button class="tab"    role="tab" aria-selected="false" data-niv="intermediaire">🟡 Intermédiaire</button>
+        <button class="tab"    role="tab" aria-selected="false" data-niv="avance">🔴 Avancé</button>
+      </div>
+
+      <!-- Barre de progression -->
+      <div class="prog-wrap" aria-label="Ta progression">
+        <div class="prog-hd">
+          <span class="prog-lbl" id="progLbl">Ta progression — Débutant</span>
+          <span class="prog-pct" id="progPct">25%</span>
+        </div>
+        <div class="prog-bar" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+          <div class="prog-fill" id="progFill" style="width: 25%"></div>
+        </div>
+      </div>
+
+      <!-- Grille des modules — remplie dynamiquement par app.js -->
+      <div class="mod-grid" id="modGrid" role="list"></div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION RACCOURCIS — Référence interactive
+       Recherche textuelle + filtrage par catégorie
+  ============================================= -->
+  <section class="sc-sec" id="raccourcis" aria-label="Raccourcis Blender">
+
+    <div class="sec-lbl">Référence des raccourcis</div>
+    <h2 class="sec-h">Tous les raccourcis,<br>enfin expliqués</h2>
+    <p class="sec-p">Cherche par action ou filtre par catégorie. Clique pour copier.</p>
+
+    <!-- Barre de recherche -->
+    <div class="sc-search">
+      <span class="sc-ico" aria-hidden="true">🔍</span>
+      <input
+        type="search"
+        id="scInput"
+        placeholder="Chercher... ex: déplacer, extrusion, rendu..."
+        aria-label="Rechercher un raccourci"
+        autocomplete="off"
+      >
+    </div>
+
+    <!-- Filtres par catégorie -->
+    <div class="cats" id="catZone" role="group" aria-label="Filtrer par catégorie">
+      <button class="cat on" data-cat="tous">Tous</button>
+      <button class="cat"    data-cat="navigation">Navigation</button>
+      <button class="cat"    data-cat="selection">Sélection</button>
+      <button class="cat"    data-cat="modelisation">Modélisation</button>
+      <button class="cat"    data-cat="rendu">Rendu</button>
+      <button class="cat"    data-cat="edition">Mode Édition</button>
+    </div>
+
+    <!-- Grille des raccourcis — remplie dynamiquement par app.js -->
+    <div class="sc-grid" id="scGrid" role="list"></div>
+
+  </section>
+
+
+  <!-- =============================================
+       SECTION RESSOURCES & CHECKLIST
+         — Gauche : checklist de progression
+         — Droite : ressources recommandées
+  ============================================= -->
+  <section class="ress-sec" id="ressources" aria-label="Ressources et checklist">
+    <div class="ress-in">
+
+      <!-- Colonne gauche — Checklist -->
+      <div>
+        <div class="sec-lbl">Checklist de progression</div>
+        <h3>Valide chaque étape</h3>
+        <div id="chkList" role="list" aria-label="Étapes à valider"></div>
+        <p id="chkProg" style="font-size: 12px; color: var(--txt3); margin-top: 14px"></p>
+      </div>
+
+      <!-- Colonne droite — Ressources -->
+      <div>
+        <div class="sec-lbl">Ressources sélectionnées</div>
+        <h3>Les meilleurs tutos, triés pour toi</h3>
+        <div id="ressList" role="list" aria-label="Ressources recommandées"></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION COMMUNAUTÉ — Questions & Entraide
+       Fil de questions + formulaire de soumission
+  ============================================= -->
+  <section class="com-sec" id="communaute" aria-label="Communauté">
+
+    <div class="sec-lbl">Communauté</div>
+    <h2 class="sec-h">Tu n'es pas seul</h2>
+    <p class="sec-p">
+      Pose tes questions, partage tes rendus.
+      La communauté répond vite et sans jugement.
+    </p>
+
+    <!-- Fil des questions — rempli dynamiquement par app.js -->
+    <div class="q-grid" id="qGrid" role="list" aria-label="Questions de la communauté"></div>
+
+    <!-- Formulaire de soumission -->
+    <div class="ask" aria-label="Poser une question">
+      <h4>📬 Poser une question</h4>
+
+      <input
+        type="text"
+        class="fc"
+        id="qTitre"
+        placeholder="Ton problème en une phrase..."
+        aria-label="Titre de ta question"
+        maxlength="120"
+      >
+
+      <textarea
+        class="fc"
+        id="qDesc"
+        placeholder="Décris ton problème, ton niveau, ce que tu as déjà essayé..."
+        aria-label="Description de ta question"
+      ></textarea>
+
+      <button class="bto" id="btnPost">Envoyer ma question →</button>
+    </div>
+
+  </section>
+
+
+  <!-- =============================================
+       FOOTER — Pied de page
+  ============================================= -->
+  <footer role="contentinfo">
+    <div class="fl">Blender<span>Start</span></div>
+    <p>Fait avec ❤️ pour Lucas et tous les débutants Blender</p>
+    <p style="margin-top: 8px; font-size: 11px; opacity: .4">
+      Tchoffo Martinez · Adjibla Mark Ivan · Yana Gabrielle
+    </p>
+  </footer>
+
+
+  <!-- =============================================
+       MODAL — Contenu de la leçon sélectionnée
+       Ouverture / fermeture gérée par app.js
+  ============================================= -->
+  <div
+    class="moverlay"
+    id="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="mTitre"
+    aria-hidden="true"
+  >
+    <div class="mbox">
+
+      <div class="mhd">
+        <div class="mh-titre" id="mTitre"></div>
+        <button class="mcls" id="mFermer" aria-label="Fermer la leçon">✕</button>
+      </div>
+
+      <div id="mContenu"></div>
+
+      <button class="bval" id="mValider">✓ Marquer comme terminé</button>
+
+    </div>
+  </div>
+
+
+  <!-- =============================================
+       TOAST — Notification temporaire
+       Affichée et masquée dynamiquement par app.js
+  ============================================= -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <span id="tIco" aria-hidden="true">✅</span>
+    <span id="tMsg">Super !</span>
+  </div>
+
+
+  <!-- Script principal -->
+  <script src="blender.js"></script>
+
+</body>
+</html>
